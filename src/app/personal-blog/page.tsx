@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Blog, makePreview } from "./blogFacade";
 
-export const revalidate = 3600; // rebuild at most once an hour
+export const revalidate = 60; // rebuild at most once an hour
 
 export default async function PersonalBlog() {
   const posts = await Blog.getPosts();
