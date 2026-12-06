@@ -48,24 +48,10 @@ export default function Sidebar() {
                     </p>
                 </Link>
 
-            {/* Computer Science */}
-            <Link href={"/computer-science"} onClick={()=>{setSidebarVisible(!sidebarVisible) ; console.log(sidebarVisible)}} className=" px-[30px] py-[2.5px] w-full hover:font-bold rounded-md hover:bg-[#707c8da9] bg-opacity-50 hover:text-white">
+            {/* Portfolio */}
+            <Link href={"/portfolio"} onClick={()=>{setSidebarVisible(!sidebarVisible) ; console.log(sidebarVisible)}} className=" px-[30px] py-[2.5px] w-full hover:font-bold rounded-md hover:bg-[#707c8da9] bg-opacity-50 hover:text-white">
                 <p>
-                    Computer Science
-                </p>
-            </Link>
-
-            {/* Music */}
-            <Link href={"/music"} onClick={()=>{setSidebarVisible(!sidebarVisible) ; console.log(sidebarVisible)}} className=" px-[30px] py-[2.5px] w-full hover:font-bold rounded-md hover:bg-[#707c8da9] bg-opacity-50 hover:text-white">
-                <p>
-                    Music
-                </p>
-            </Link>
-
-            {/* Personal Blog */}
-            <Link href={"/personal-blog"} onClick={()=>{setSidebarVisible(!sidebarVisible) ; console.log(sidebarVisible)}} className=" px-[30px] py-[2.5px] w-full hover:font-bold rounded-md hover:bg-[#707c8da9] bg-opacity-50 hover:text-white">
-                <p>
-                    Personal Blog
+                    Portfolio
                 </p>
             </Link>
 
@@ -75,6 +61,20 @@ export default function Sidebar() {
                     Photography
                 </p>
             </Link>
+
+            {/* Personal Blog */}
+            {/* <Link href={"/personal-blog"} onClick={()=>{setSidebarVisible(!sidebarVisible) ; console.log(sidebarVisible)}} className=" px-[30px] py-[2.5px] w-full hover:font-bold rounded-md hover:bg-[#707c8da9] bg-opacity-50 hover:text-white">
+                <p>
+                    Personal Blog
+                </p>
+            </Link> */}
+
+            {/* Music */}
+            {/* <Link href={"/music"} onClick={()=>{setSidebarVisible(!sidebarVisible) ; console.log(sidebarVisible)}} className=" px-[30px] py-[2.5px] w-full hover:font-bold rounded-md hover:bg-[#707c8da9] bg-opacity-50 hover:text-white">
+                <p>
+                    Music
+                </p>
+            </Link> */}
 
             <div className="absolute bottom-[15px] flex flex-row space-x-[20px]">
                 {/* Socials Icons */}

@@ -5,14 +5,14 @@ import { TbExternalLink } from "react-icons/tb";
 
 
 
-export default function ComputerScience() {
+export default function Portfolio() {
   return (
     <main className="flex min-h-screen flex-col items-center justify-between">
 
       
       <div className="flex min-h-screen flex-col items-center justify-center "> 
         <h1 className="text-4xl text-center text-white md:text-7xl font-Arimo font-bold z-20 pointer-events-none select-none">
-            COMPUTER SCIENCE
+            PORTFOLIO
         </h1>
         <video playsInline src="/videos/computer science.mp4" autoPlay loop muted preload='auto' width='1280' height='720' className="object-cover absolute w-screen h-screen justify-center z-0 pointer-events-none"></video>
         <div className="bg-black absolute w-full h-screen justify-center z-10 opacity-30"></div>
