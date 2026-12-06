@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function Navbar() {
   return (
-    <div className="hidden md:flex text-2xl font-Anonymous_Pro text-white font-medium w-full h-[70px] absolute z-30 flex-row justify-center items-center space-x-[115px]">
+    <div className="hidden md:flex text-2xl font-Anonymous_Pro text-white font-medium w-full h-[70px] absolute z-30 flex-row justify-evenly items-center ">
         {/* Home, Portfolio, Music, Personal Blog */}
 
         {/* Home Button */}
@@ -27,11 +27,11 @@ export default function Navbar() {
             </Link>
 
             {/* Personal Blog */}
-            {/* <Link href={"/personal-blog"}>
+            <Link href={"/personal-blog"}>
                 <p>
                     Personal Blog
                 </p>
-            </Link> */}
+            </Link>
 
             {/* Music */}
             {/* <Link href={"/music"}>

@@ -63,11 +63,11 @@ export default function Sidebar() {
             </Link>
 
             {/* Personal Blog */}
-            {/* <Link href={"/personal-blog"} onClick={()=>{setSidebarVisible(!sidebarVisible) ; console.log(sidebarVisible)}} className=" px-[30px] py-[2.5px] w-full hover:font-bold rounded-md hover:bg-[#707c8da9] bg-opacity-50 hover:text-white">
+            <Link href={"/personal-blog"} onClick={()=>{setSidebarVisible(!sidebarVisible) ; console.log(sidebarVisible)}} className=" px-[30px] py-[2.5px] w-full hover:font-bold rounded-md hover:bg-[#707c8da9] bg-opacity-50 hover:text-white">
                 <p>
                     Personal Blog
                 </p>
-            </Link> */}
+            </Link>
 
             {/* Music */}
             {/* <Link href={"/music"} onClick={()=>{setSidebarVisible(!sidebarVisible) ; console.log(sidebarVisible)}} className=" px-[30px] py-[2.5px] w-full hover:font-bold rounded-md hover:bg-[#707c8da9] bg-opacity-50 hover:text-white">

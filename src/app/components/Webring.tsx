@@ -96,7 +96,7 @@ export default function Webring({ title = 'you\'re viewing', current, url }: { t
                 <div className="justify-center pt-[10px] pb-[20px] flex flex-row space-x-[20px]">
                     {/* COPYRIGHT TAG */}
                     <p>
-                      Copyright © 2024 Christopher Tse - All rights reserved.
+                      Copyright © 2026 Christopher Tse - All rights reserved.
                     </p>
                 </div>
             </div>
