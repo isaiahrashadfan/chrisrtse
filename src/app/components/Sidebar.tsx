@@ -79,10 +79,8 @@ export default function Sidebar() {
             <div className="absolute bottom-[15px] flex flex-row space-x-[20px]">
                 {/* Socials Icons */}
                 <Link target="_blank" href="https://www.instagram.com/cchristse/"><SiInstagram></SiInstagram></Link>
-                <Link target="_blank" href="https://discord.com/users/85194740890337280"><SiDiscord></SiDiscord></Link>
                 <Link target="_blank" href="https://www.linkedin.com/in/chris-tse-irf/"><FaLinkedin></FaLinkedin></Link>
                 <Link target="_blank" href="https://github.com/isaiahrashadfan"><SiGithub></SiGithub></Link>
-                <Link target="_blank" href="https://open.spotify.com/user/natutari?si=9512990e04204690"><SiSpotify></SiSpotify></Link>
             </div>
 
                 
