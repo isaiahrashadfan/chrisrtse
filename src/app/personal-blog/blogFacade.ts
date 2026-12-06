@@ -9,6 +9,20 @@ export type Post = {
   created_at: string;
 };
 
+export function makePreview(markdown: string, maxLength = 160): string {
+  const text = markdown
+    .replace(/```[\s\S]*?```/g, "")          // code blocks
+    .replace(/^#{1,6}\s.*$/gm, "")           // heading lines (# through ######)
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, "")    // images
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1") // links -> link text
+    .replace(/[#>*_`~-]/g, "")               // markdown symbols
+    .replace(/\s+/g, " ")                    // collapse whitespace/newlines
+    .trim();
+
+  if (text.length <= maxLength) return text;
+  return text.slice(0, maxLength).replace(/\s+\S*$/, "") + "…";
+}
+
 export const Blog = {
   async getPosts(): Promise<Post[]> {
     const { data, error } = await supabase

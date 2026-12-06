@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Blog } from "./blogFacade";
+import { Blog, makePreview } from "./blogFacade";
 
 export const revalidate = 3600; // rebuild at most once an hour
 
@@ -50,6 +50,9 @@ export default async function PersonalBlog() {
                 </Link>
                 <p className="mt-1 text-sm font-Anonymous_Pro text-gray-500">
                   {new Date(p.created_at).toLocaleDateString()}
+                </p>
+                <p className="mt-2 font-Anonymous_Pro text-black">
+                  {makePreview(p.content)}
                 </p>
               </li>
             ))}
