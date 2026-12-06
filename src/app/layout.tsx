@@ -10,7 +10,7 @@ import Webring from "./components/Webring";
 
 export const metadata: Metadata = {
   title: 'Chris Tse',
-  description: 'Developer by day, hobbyist on the side.',
+  description: 'Strike while the iron\'s hot.',
   icons: {
     icon: './public/favicon.ico',
   },
